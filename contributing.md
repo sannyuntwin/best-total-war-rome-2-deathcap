@@ -202,6 +202,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Total War: ROME II · Updated 2026-12-14 · Shared under the MIT License*
+*Total War: ROME II · Updated 2026-12-16 · Shared under the MIT License*
 
-<!-- last reviewed 2026-12-14 -->
+<!-- last reviewed 2026-12-16 -->
